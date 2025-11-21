@@ -1,0 +1,2 @@
+# The Odin Project Recipes
+The current project through The Odin Project is to create a recipe website using the foundations of HTML that i have learned. I will demonstrate my knowledge of HTML like setting up proper boilerplates, using the correct elements for my text, and show how i can use images and links. I will also show my git abilities writing meaningful git commits and using github to store my repositorys.
