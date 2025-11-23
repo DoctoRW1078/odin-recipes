@@ -1,0 +1,47 @@
+* {
+    font-family: "Monaco", Arial;
+    background-color: #F8F9FA;
+    border-color: #6B705C;
+    color: #000000;
+}
+
+a {
+    all: unset;
+}
+
+h1 {
+    text-align: center;
+    border-bottom: 4px solid #6B705C;
+}
+
+ol, 
+ul {
+    border-right: 2px solid #6B705C;
+    border-bottom: 2px solid #6B705C;
+    border-top: 2px solid #F8F9FA;
+    margin: 0 50px;
+    background-color: #f0f0f0;
+}
+
+li {
+    background-color: #f0f0f0;
+}
+
+body {
+    margin: 10px;
+}
+
+img {
+        border: 2px solid #6B705C;
+}
+
+.link {
+    list-style-type: none;
+    text-align: center;
+    padding: 3px;
+    border: 1px solid #6B705C;
+    width: 200px;
+    margin: 3px;
+    color: #33362c;
+    cursor: pointer;
+}
